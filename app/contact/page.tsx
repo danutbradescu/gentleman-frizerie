@@ -118,7 +118,7 @@ export default function ContactPage() {
             {/* Date contact */}
             <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem", marginBottom: "2.5rem" }}>
               {[
-                { label: "Telefon", value: "0723924186", href: "tel:+40723924186" },
+                { label: "Telefon", value: "0774370021", href: "tel:+40774370021" },
                 { label: "Email", value: "valeanuhairstyle@gmail.com", href: "mailto:valeanuhairstyle@gmail.com" },
                 { label: "Adresă", value: "Strada Marului 1, 215200 Motru, Gorj", href: undefined },
               ].map(item => (
