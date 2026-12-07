@@ -53,8 +53,8 @@ export default function Footer() {
           <p style={{ fontSize: "0.6rem", letterSpacing: "0.25em", textTransform: "uppercase", color: "rgba(255,255,255,0.25)", marginBottom: "0.25rem" }}>
             Contact
           </p>
-          <a href="tel:+40723924186" style={{ fontSize: "0.78rem", color: "rgba(255,255,255,0.5)", textDecoration: "none" }}>
-            0723 924 186
+          <a href="tel:+40774370021" style={{ fontSize: "0.78rem", color: "rgba(255,255,255,0.5)", textDecoration: "none" }}>
+            (0774) 370 021
           </a>
           <a href="mailto:valeanuhairstyle@gmail.com" style={{ fontSize: "0.78rem", color: "rgba(255,255,255,0.5)", textDecoration: "none" }}>
             valeanuhairstyle@gmail.com
